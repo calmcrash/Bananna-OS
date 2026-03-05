@@ -1,0 +1,7 @@
+{
+  "name": "Bananna OS",
+  "description": "High-performance neural imaging with robotic circuit-driven creativity and pro editing tools.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
